@@ -1,0 +1,33 @@
+{
+  "login": {
+    "header": "Login",
+    "prompt": "Don't have an account?"
+  },
+  "signup": {
+    "header": "Sign Up",
+    "prompt": "Already have an account?"
+  },
+  "email_verification_text": "We'll send a verification code to your email",
+  "verify_header": "Verify Your Email",
+  "verify_description": "We've sent a verification code to {{email}}",
+  "verify_resend": "Resend",
+  "verify_resend_in": "Resend in {{seconds}}s",
+  "verify_no_code": "Didn't receive a code?",
+  "verify_back_to_email": "Back to email",
+  "email_form_description": "Enter your email to {{action}} to your account",
+  "invite_header": "Invitation Management",
+  "invite_description": "Manage users who signed up with your invite code",
+  "invite_stats_total": "Total",
+  "invite_stats_all":"All",
+  "invite_table_name": "Invitations",
+  "invite_table_search_table": "Search by email or name...",
+  "invite_table_status": "Status",
+  "invite_table_date": "Joined",
+  "invite_pending": "Pending",
+  "invite_approved": "Approved",
+  "invite_rejected": "Rejected",
+  "invite_action_approve": "Approve",
+  "invite_action_reject": "Reject",
+  "invite_action_resend": "Resend Invitation",
+  "invite_empty": "No invitations found."
+}
